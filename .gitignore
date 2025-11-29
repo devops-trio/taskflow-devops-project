@@ -1,0 +1,14 @@
+# Node
+node_modules/
+npm-debug.log
+yarn-error.log
+
+# Env files
+.env
+.env.*
+
+# OS / editor
+.DS_Store
+.idea/
+.vscode/
+
